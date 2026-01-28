@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:gravity="center_horizontal"
+    android:background="@color/bg_light">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Intent Explorer"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="@color/primary_dark"
+        android:layout_marginTop="24dp"
+        android:layout_marginBottom="32dp" />
+
+    <Button
+        android:id="@+id/btnActivityToActivity"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:layout_marginBottom="12dp"
+        android:text="Activity to Activity"
+        android:backgroundTint="@color/primary_blue"
+        android:textColor="@color/white" />
+
+    <Button
+        android:id="@+id/btnActivityToService"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:layout_marginBottom="12dp"
+        android:text="Activity to Service"
+        android:backgroundTint="@color/primary_blue"
+        android:textColor="@color/white" />
+
+    <Button
+        android:id="@+id/btnActivityToSystemApp"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:layout_marginBottom="12dp"
+        android:text="Activity to System App"
+        android:backgroundTint="@color/primary_blue"
+        android:textColor="@color/white" />
+
+    <Button
+        android:id="@+id/btnActivityToOtherApp"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:layout_marginBottom="12dp"
+        android:text="Activity to Other App"
+        android:backgroundTint="@color/primary_blue"
+        android:textColor="@color/white" />
+
+    <Button
+        android:id="@+id/btnActivityToBroadcast"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:layout_marginBottom="12dp"
+        android:text="Activity to Broadcast"
+        android:backgroundTint="@color/primary_blue"
+        android:textColor="@color/white" />
+
+</LinearLayout>
